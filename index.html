@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Black Chair — Premium Barbershop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">THE BLACK CHAIR</a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Work</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-nav">Book Now</a>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Work</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Book Now</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Est. 2018 — New York City</p>
+      <h1>Where Craft<br /><em>Meets Edge</em></h1>
+      <p class="hero-sub">Premium cuts. Timeless style. The Black Chair is more than a barbershop — it's a ritual.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Reserve Your Chair</a>
+        <a href="#services" class="btn-ghost">Our Services</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>PRECISION CUTS</span><span class="dot">·</span>
+      <span>HOT TOWEL SHAVES</span><span class="dot">·</span>
+      <span>BEARD SCULPTING</span><span class="dot">·</span>
+      <span>HAIR TREATMENTS</span><span class="dot">·</span>
+      <span>SCALP CARE</span><span class="dot">·</span>
+      <span>PRECISION CUTS</span><span class="dot">·</span>
+      <span>HOT TOWEL SHAVES</span><span class="dot">·</span>
+      <span>BEARD SCULPTING</span><span class="dot">·</span>
+      <span>HAIR TREATMENTS</span><span class="dot">·</span>
+      <span>SCALP CARE</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=700&q=80" alt="Barber at work" />
+          </div>
+          <div class="about-stat">
+            <span class="stat-num">12+</span>
+            <span class="stat-label">Years of Craft</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-label">About Us</p>
+          <h2>We Don't Just Cut Hair. We Define You.</h2>
+          <p>The Black Chair was born from a single obsession: the perfect cut. Founded in 2018 by master barber Marcus Cole, our shop blends old-world barbering tradition with a modern, refined aesthetic.</p>
+          <p>Every client sits down as one person and leaves as another. That's not just a cut — that's transformation.</p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-num">4,800+</span>
+              <span class="stat-label">Satisfied Clients</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">6</span>
+              <span class="stat-label">Master Barbers</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Premium Products</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What We Offer</p>
+        <h2>Our Services</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-num">01</div>
+          <h3>Signature Cut</h3>
+          <p>A full consultation followed by a precision cut tailored to your face shape, lifestyle, and vision.</p>
+          <div class="service-footer">
+            <span class="price">$55</span>
+            <span class="duration">45 min</span>
+          </div>
+        </div>
+        <div class="service-card featured">
+          <div class="service-badge">Most Popular</div>
+          <div class="service-num">02</div>
+          <h3>Cut & Hot Towel Shave</h3>
+          <p>Our flagship experience. Precision cut followed by a traditional straight-razor shave with hot towel treatment.</p>
+          <div class="service-footer">
+            <span class="price">$90</span>
+            <span class="duration">75 min</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-num">03</div>
+          <h3>Beard Sculpting</h3>
+          <p>Define your shape. Whether sharp lines or natural volume, we craft beards that frame your best self.</p>
+          <div class="service-footer">
+            <span class="price">$40</span>
+            <span class="duration">30 min</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-num">04</div>
+          <h3>Scalp Treatment</h3>
+          <p>Deep cleanse, exfoliation, and nourishing mask. For the man who takes his grooming seriously.</p>
+          <div class="service-footer">
+            <span class="price">$65</span>
+            <span class="duration">60 min</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-num">05</div>
+          <h3>The Works</h3>
+          <p>Everything we do, all at once. Cut, shave, beard, scalp treatment, and a complimentary drink.</p>
+          <div class="service-footer">
+            <span class="price">$140</span>
+            <span class="duration">120 min</span>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-num">06</div>
+          <h3>Junior Cut</h3>
+          <p>For the next generation. Precision cuts for young men ages 5–16, with a calm and welcoming approach.</p>
+          <div class="service-footer">
+            <span class="price">$30</span>
+            <span class="duration">30 min</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Our Work</p>
+        <h2>The Craft Speaks</h2>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall">
+        <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=600&q=80" alt="Haircut" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1621605815971-8f9b6c9fd7c6?w=600&q=80" alt="Barber" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600&q=80" alt="Shave" />
+      </div>
+      <div class="gallery-item tall">
+        <img src="https://images.unsplash.com/photo-1622288432450-277d0fef5b7a?w=600&q=80" alt="Beard" />
+      </div>
+      <div class="gallery-item wide">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900&q=80" alt="Shop interior" />
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">The Crew</p>
+        <h2>Meet Your Barbers</h2>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Marcus Cole" />
+          </div>
+          <div class="team-info">
+            <h3>Marcus Cole</h3>
+            <p class="team-role">Founder & Master Barber</p>
+            <p class="team-bio">12 years in the chair. Specializes in classic cuts and straight-razor shaves.</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=80" alt="Devon Ray" />
+          </div>
+          <div class="team-info">
+            <h3>Devon Ray</h3>
+            <p class="team-role">Senior Barber</p>
+            <p class="team-bio">Fade specialist with an eye for texture and modern styles.</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-img">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80" alt="Leo Vance" />
+          </div>
+          <div class="team-info">
+            <h3>Leo Vance</h3>
+            <p class="team-role">Barber & Beard Artist</p>
+            <p class="team-bio">Beard sculpting is his language. Sharp lines, clean edges, every time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What Clients Say</p>
+        <h2>The Experience</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"I've been going to barbers my whole life. The Black Chair is in a different league. Marcus doesn't just cut — he listens."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JT</div>
+            <div>
+              <strong>James T.</strong>
+              <span>Client since 2020</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The hot towel shave experience alone is worth every penny. I leave feeling like a completely different man."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">RK</div>
+            <div>
+              <strong>Rafael K.</strong>
+              <span>Client since 2021</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The attention to detail is unreal. Devon gave me the cleanest fade I've ever had. I'm not going anywhere else."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AM</div>
+            <div>
+              <strong>Andre M.</strong>
+              <span>Client since 2022</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / BOOKING -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="section-label">Reserve Your Chair</p>
+          <h2>Book an Appointment</h2>
+          <p>Walk-ins welcome when available. For the best experience, reserve your chair in advance.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <strong>Location</strong>
+                <span>142 West 23rd Street, New York, NY 10011</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div>
+                <strong>Phone</strong>
+                <span>(212) 555-0148</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">🕐</span>
+              <div>
+                <strong>Hours</strong>
+                <span>Mon–Fri: 9am – 8pm</span>
+                <span>Sat: 8am – 6pm</span>
+                <span>Sun: 10am – 4pm</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="Marcus" required />
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Cole" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="you@email.com" required />
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" placeholder="(212) 555-0000" />
+          </div>
+          <div class="form-group">
+            <label>Service</label>
+            <select required>
+              <option value="" disabled selected>Select a service</option>
+              <option>Signature Cut — $55</option>
+              <option>Cut & Hot Towel Shave — $90</option>
+              <option>Beard Sculpting — $40</option>
+              <option>Scalp Treatment — $65</option>
+              <option>The Works — $140</option>
+              <option>Junior Cut — $30</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Preferred Date & Time</label>
+            <input type="datetime-local" required />
+          </div>
+          <button type="submit" class="btn-primary full-width">Reserve My Chair</button>
+          <div class="form-success" id="formSuccess">
+            ✓ Booking request sent. We'll confirm within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p class="logo">THE BLACK CHAIR</p>
+          <p>Premium barbershop in the heart of New York City. Where craft meets edge since 2018.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="TikTok">TK</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <strong>Services</strong>
+          <a href="#services">Signature Cut</a>
+          <a href="#services">Hot Towel Shave</a>
+          <a href="#services">Beard Sculpting</a>
+          <a href="#services">Scalp Treatment</a>
+          <a href="#services">The Works</a>
+        </div>
+        <div class="footer-col">
+          <strong>Studio</strong>
+          <a href="#about">Our Story</a>
+          <a href="#team">The Team</a>
+          <a href="#gallery">Our Work</a>
+          <a href="#contact">Book Now</a>
+        </div>
+        <div class="footer-col">
+          <strong>Visit</strong>
+          <span>142 West 23rd Street</span>
+          <span>New York, NY 10011</span>
+          <span>(212) 555-0148</span>
+          <span>info@theblackchair.com</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 The Black Chair. All rights reserved.</span>
+        <span>Crafted with precision.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
